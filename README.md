@@ -1,5 +1,7 @@
 ## Hi 👋 I’m JayLiZewen
-<img width="867" height="784" alt="hello" src="https://github.com/user-attachments/assets/bee10dbe-df0a-4424-b86d-0bde74dddff6" />
+<p align="center">
+  <img src="./hello.jpg" alt="Hello" width="200" />
+</p>
 
 <!--
 **JayLiZewen/JayLiZewen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
